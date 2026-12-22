@@ -1,420 +1,5 @@
 [
   {
-    "artist": "Bon Jovi",
-    "title": "Only Lonely",
-    "search": "https://www.youtube.com/results?search_query=Bon%20Jovi%20Only%20Lonely"
-  },
-  {
-    "artist": "Keel",
-    "title": "Somebody's Waiting",
-    "search": "https://www.youtube.com/results?search_query=Keel%20Somebody%27s%20Waiting"
-  },
-  {
-    "artist": "Gomagog",
-    "title": "I Will Be There",
-    "search": "https://www.youtube.com/results?search_query=Gomagog%20I%20Will%20Be%20There"
-  },
-  {
-    "artist": "Saigon Kick",
-    "title": "Love Is On The Way",
-    "search": "https://www.youtube.com/results?search_query=Saigon%20Kick%20Love%20Is%20On%20The%20Way"
-  },
-  {
-    "artist": "White Lion",
-    "title": "Tell Me",
-    "search": "https://www.youtube.com/results?search_query=White%20Lion%20Tell%20Me"
-  },
-  {
-    "artist": "Keel",
-    "title": "I Said The Wrong Thing To The Right Girl",
-    "search": "https://www.youtube.com/results?search_query=Keel%20I%20Said%20The%20Wrong%20Thing%20To%20The%20Right%20Girl"
-  },
-  {
-    "artist": "Lita Ford",
-    "title": "Falling In And Out Of Love",
-    "search": "https://www.youtube.com/results?search_query=Lita%20Ford%20Falling%20In%20And%20Out%20Of%20Love"
-  },
-  {
-    "artist": "Wildside",
-    "title": "Just Another Night",
-    "search": "https://www.youtube.com/results?search_query=Wildside%20Just%20Another%20Night"
-  },
-  {
-    "artist": "Damn Yankees",
-    "title": "Coming Of Age",
-    "search": "https://www.youtube.com/results?search_query=Damn%20Yankees%20Coming%20Of%20Age"
-  },
-  {
-    "artist": "Bonham",
-    "title": "Wait For You",
-    "search": "https://www.youtube.com/results?search_query=Bonham%20Wait%20For%20You"
-  },
-  {
-    "artist": "Heart",
-    "title": "If Looks Could Kill",
-    "search": "https://www.youtube.com/results?search_query=Heart%20If%20Looks%20Could%20Kill"
-  },
-  {
-    "artist": "Guns N' Roses",
-    "title": "Patience",
-    "search": "https://www.youtube.com/results?search_query=Guns%20N%27%20Roses%20Patience"
-  },
-  {
-    "artist": "Dokken",
-    "title": "It's Not Love",
-    "search": "https://www.youtube.com/results?search_query=Dokken%20It%27s%20Not%20Love"
-  },
-  {
-    "artist": "Sammy Hagar",
-    "title": "I'll Fall In Love Again",
-    "search": "https://www.youtube.com/results?search_query=Sammy%20Hagar%20I%27ll%20Fall%20In%20Love%20Again"
-  },
-  {
-    "artist": "Extreme",
-    "title": "Rise",
-    "search": "https://www.youtube.com/results?search_query=Extreme%20Rise"
-  },
-  {
-    "artist": "Damn Yankees",
-    "title": "Come Again",
-    "search": "https://www.youtube.com/results?search_query=Damn%20Yankees%20Come%20Again"
-  },
-  {
-    "artist": "Ratt",
-    "title": "Don't Bite the Hand That Feeds You",
-    "search": "https://www.youtube.com/results?search_query=Ratt%20Don%27t%20Bite%20the%20Hand%20That%20Feeds%20You"
-  },
-  {
-    "artist": "Killer Dwarfs",
-    "title": "Doesn't Matter",
-    "search": "https://www.youtube.com/results?search_query=Killer%20Dwarfs%20Doesn%27t%20Matter"
-  },
-  {
-    "artist": "Def Leppard",
-    "title": "Pour Some Sugar On Me",
-    "search": "https://www.youtube.com/results?search_query=Def%20Leppard%20Pour%20Some%20Sugar%20On%20Me"
-  },
-  {
-    "artist": "Blue Murder",
-    "title": "Jelly Roll",
-    "search": "https://www.youtube.com/results?search_query=Blue%20Murder%20Jelly%20Roll"
-  },
-  {
-    "artist": "Skid Row",
-    "title": "Forever",
-    "search": "https://www.youtube.com/results?search_query=Skid%20Row%20Forever"
-  },
-  {
-    "artist": "Death Angel",
-    "title": "A Room With A View",
-    "search": "https://www.youtube.com/results?search_query=Death%20Angel%20A%20Room%20With%20A%20View"
-  },
-  {
-    "artist": "Night Ranger",
-    "title": "When You Close Your Eyes",
-    "search": "https://www.youtube.com/results?search_query=Night%20Ranger%20When%20You%20Close%20Your%20Eyes"
-  },
-  {
-    "artist": "Tesla",
-    "title": "Call It What You Want",
-    "search": "https://www.youtube.com/results?search_query=Tesla%20Call%20It%20What%20You%20Want"
-  },
-  {
-    "artist": "Axe",
-    "title": "Rock 'N' Roll Party In the Streets",
-    "search": "https://www.youtube.com/results?search_query=Axe%20Rock%20%27N%27%20Roll%20Party%20In%20the%20Streets"
-  },
-  {
-    "artist": "Steelheart",
-    "title": "She's Gone",
-    "search": "https://www.youtube.com/results?search_query=Steelheart%20She%27s%20Gone"
-  },
-  {
-    "artist": "Vinnie Vincent Invasion",
-    "title": "That Time Of Year",
-    "search": "https://www.youtube.com/results?search_query=Vinnie%20Vincent%20Invasion%20That%20Time%20Of%20Year"
-  },
-  {
-    "artist": "Van Halen",
-    "title": "Little Guitars",
-    "search": "https://www.youtube.com/results?search_query=Van%20Halen%20Little%20Guitars"
-  },
-  {
-    "artist": "Ace Frehley",
-    "title": "Do Ya",
-    "search": "https://www.youtube.com/results?search_query=Ace%20Frehley%20Do%20Ya"
-  },
-  {
-    "artist": "Shotgun Messiah",
-    "title": "Heartbreak Blvd.",
-    "search": "https://www.youtube.com/results?search_query=Shotgun%20Messiah%20Heartbreak%20Blvd."
-  },
-  {
-    "artist": "Kix",
-    "title": "Cold Blood",
-    "search": "https://www.youtube.com/results?search_query=Kix%20Cold%20Blood"
-  },
-  {
-    "artist": "Scorpions",
-    "title": "Bad Boys Running Wild",
-    "search": "https://www.youtube.com/results?search_query=Scorpions%20Bad%20Boys%20Running%20Wild"
-  },
-  {
-    "artist": "Tesla",
-    "title": "Edison's Medicine",
-    "search": "https://www.youtube.com/results?search_query=Tesla%20Edison%27s%20Medicine"
-  },
-  {
-    "artist": "XYZ",
-    "title": "What Keeps Me Loving You",
-    "search": "https://www.youtube.com/results?search_query=XYZ%20What%20Keeps%20Me%20Loving%20You"
-  },
-  {
-    "artist": "White Lion",
-    "title": "Little Fighter",
-    "search": "https://www.youtube.com/results?search_query=White%20Lion%20Little%20Fighter"
-  },
-  {
-    "artist": "KISS",
-    "title": "Uh! All Night",
-    "search": "https://www.youtube.com/results?search_query=KISS%20Uh%21%20All%20Night"
-  },
-  {
-    "artist": "Kingdom Come",
-    "title": "Living Out Of Touch",
-    "search": "https://www.youtube.com/results?search_query=Kingdom%20Come%20Living%20Out%20Of%20Touch"
-  },
-  {
-    "artist": "Harem Scarem",
-    "title": "Honestly",
-    "search": "https://www.youtube.com/results?search_query=Harem%20Scarem%20Honestly"
-  },
-  {
-    "artist": "Vixen",
-    "title": "Edge Of A Broken Heart",
-    "search": "https://www.youtube.com/results?search_query=Vixen%20Edge%20Of%20A%20Broken%20Heart"
-  },
-  {
-    "artist": "Ratt",
-    "title": "Body Talk",
-    "search": "https://www.youtube.com/results?search_query=Ratt%20Body%20Talk"
-  },
-  {
-    "artist": "KISS",
-    "title": "Rise To It",
-    "search": "https://www.youtube.com/results?search_query=KISS%20Rise%20To%20It"
-  },
-  {
-    "artist": "Bon Jovi",
-    "title": "Always",
-    "search": "https://www.youtube.com/results?search_query=Bon%20Jovi%20Always"
-  },
-  {
-    "artist": "Jani Lane of Warrant",
-    "title": "Have Yourself A Merry Little Christmas",
-    "search": "https://www.youtube.com/results?search_query=Jani%20Lane%20of%20Warrant%20Have%20Yourself%20A%20Merry%20Little%20Christmas"
-  },
-  {
-    "artist": "Y&T",
-    "title": "Summertime Girls",
-    "search": "https://www.youtube.com/results?search_query=Y%26T%20Summertime%20Girls"
-  },
-  {
-    "artist": "Electric Boys",
-    "title": "All Lips And Hips",
-    "search": "https://www.youtube.com/results?search_query=Electric%20Boys%20All%20Lips%20And%20Hips"
-  },
-  {
-    "artist": "Michael Schenker Group",
-    "title": "Rock My Nights Away",
-    "search": "https://www.youtube.com/results?search_query=Michael%20Schenker%20Group%20Rock%20My%20Nights%20Away"
-  },
-  {
-    "artist": "Nelson",
-    "title": "Easy Money",
-    "search": "https://www.youtube.com/results?search_query=Nelson%20Easy%20Money"
-  },
-  {
-    "artist": "Europe",
-    "title": "Open Your Heart",
-    "search": "https://www.youtube.com/results?search_query=Europe%20Open%20Your%20Heart"
-  },
-  {
-    "artist": "Lynch Mob",
-    "title": "Tangled In The Web",
-    "search": "https://www.youtube.com/results?search_query=Lynch%20Mob%20Tangled%20In%20The%20Web"
-  },
-  {
-    "artist": "Junkyard",
-    "title": "Simple Man",
-    "search": "https://www.youtube.com/results?search_query=Junkyard%20Simple%20Man"
-  },
-  {
-    "artist": "Black 'N Blue",
-    "title": "Miss Mystery",
-    "search": "https://www.youtube.com/results?search_query=Black%20%27N%20Blue%20Miss%20Mystery"
-  },
-  {
-    "artist": "KISS",
-    "title": "Lick It Up",
-    "search": "https://www.youtube.com/results?search_query=KISS%20Lick%20It%20Up"
-  },
-  {
-    "artist": "Loudness",
-    "title": "Long Distance Love",
-    "search": "https://www.youtube.com/results?search_query=Loudness%20Long%20Distance%20Love"
-  },
-  {
-    "artist": "Motley Crue",
-    "title": "Looks That Kill",
-    "search": "https://www.youtube.com/results?search_query=Motley%20Crue%20Looks%20That%20Kill"
-  },
-  {
-    "artist": "Loudness",
-    "title": "Lost Without Your Love",
-    "search": "https://www.youtube.com/results?search_query=Loudness%20Lost%20Without%20Your%20Love"
-  },
-  {
-    "artist": "Winger",
-    "title": "Seventeen",
-    "search": "https://www.youtube.com/results?search_query=Winger%20Seventeen"
-  },
-  {
-    "artist": "DIO",
-    "title": "Hungry For Heaven",
-    "search": "https://www.youtube.com/results?search_query=DIO%20Hungry%20For%20Heaven"
-  },
-  {
-    "artist": "Van Halen",
-    "title": "The Dream Is Over",
-    "search": "https://www.youtube.com/results?search_query=Van%20Halen%20The%20Dream%20Is%20Over"
-  },
-  {
-    "artist": "Aerosmith",
-    "title": "Angel",
-    "search": "https://www.youtube.com/results?search_query=Aerosmith%20Angel"
-  },
-  {
-    "artist": "Warrant",
-    "title": "Uncle Toms Cabin",
-    "search": "https://www.youtube.com/results?search_query=Warrant%20Uncle%20Toms%20Cabin"
-  },
-  {
-    "artist": "Firehouse",
-    "title": "Hold Your Fire",
-    "search": "https://www.youtube.com/results?search_query=Firehouse%20Hold%20Your%20Fire"
-  },
-  {
-    "artist": "L.A. Guns",
-    "title": "The Ballad of Jayne [Live]",
-    "search": "https://www.youtube.com/results?search_query=L.A.%20Guns%20The%20Ballad%20of%20Jayne%20%5BLive%5D"
-  },
-  {
-    "artist": "Little Angels",
-    "title": "Young Gods",
-    "search": "https://www.youtube.com/results?search_query=Little%20Angels%20Young%20Gods"
-  },
-  {
-    "artist": "Winger",
-    "title": "Madalaine",
-    "search": "https://www.youtube.com/results?search_query=Winger%20Madalaine"
-  },
-  {
-    "artist": "Cinderella",
-    "title": "The More Things Change",
-    "search": "https://www.youtube.com/results?search_query=Cinderella%20The%20More%20Things%20Change"
-  },
-  {
-    "artist": "Fate",
-    "title": "I Can't Stand Losing You",
-    "search": "https://www.youtube.com/results?search_query=Fate%20I%20Can%27t%20Stand%20Losing%20You"
-  },
-  {
-    "artist": "Motley Crue",
-    "title": "You're All I Need",
-    "search": "https://www.youtube.com/results?search_query=Motley%20Crue%20You%27re%20All%20I%20Need"
-  },
-  {
-    "artist": "Lita Ford",
-    "title": "Kiss Me Deadly",
-    "search": "https://www.youtube.com/results?search_query=Lita%20Ford%20Kiss%20Me%20Deadly"
-  },
-  {
-    "artist": "Faster Pussycat",
-    "title": "Nonstop To Nowhere",
-    "search": "https://www.youtube.com/results?search_query=Faster%20Pussycat%20Nonstop%20To%20Nowhere"
-  },
-  {
-    "artist": "Black 'N Blue",
-    "title": "I'll Be There For You",
-    "search": "https://www.youtube.com/results?search_query=Black%20%27N%20Blue%20I%27ll%20Be%20There%20For%20You"
-  },
-  {
-    "artist": "Gorky Park",
-    "title": "Try To Find Me",
-    "search": "https://www.youtube.com/results?search_query=Gorky%20Park%20Try%20To%20Find%20Me"
-  },
-  {
-    "artist": "Great White",
-    "title": "Once Bitten Twice Shy",
-    "search": "https://www.youtube.com/results?search_query=Great%20White%20Once%20Bitten%20Twice%20Shy"
-  },
-  {
-    "artist": "Faster Pussycat",
-    "title": "Poison Ivy",
-    "search": "https://www.youtube.com/results?search_query=Faster%20Pussycat%20Poison%20Ivy"
-  },
-  {
-    "artist": "Heart",
-    "title": "Nothin' At All",
-    "search": "https://www.youtube.com/results?search_query=Heart%20Nothin%27%20At%20All"
-  },
-  {
-    "artist": "Lita Ford & Ozzy Osbourne",
-    "title": "Close My Eyes Forever",
-    "search": "https://www.youtube.com/results?search_query=Lita%20Ford%20%26%20Ozzy%20Osbourne%20Close%20My%20Eyes%20Forever"
-  },
-  {
-    "artist": "Dokken",
-    "title": "The Hunter",
-    "search": "https://www.youtube.com/results?search_query=Dokken%20The%20Hunter"
-  },
-  {
-    "artist": "Def Leppard",
-    "title": "Promises",
-    "search": "https://www.youtube.com/results?search_query=Def%20Leppard%20Promises"
-  },
-  {
-    "artist": "Surgin'",
-    "title": "Shot Through The Heart",
-    "search": "https://www.youtube.com/results?search_query=Surgin%27%20Shot%20Through%20The%20Heart"
-  },
-  {
-    "artist": "Cry Wolf",
-    "title": "West Wind Blows",
-    "search": "https://www.youtube.com/results?search_query=Cry%20Wolf%20West%20Wind%20Blows"
-  },
-  {
-    "artist": "David Lee Roth",
-    "title": "Just Like Paradise",
-    "search": "https://www.youtube.com/results?search_query=David%20Lee%20Roth%20Just%20Like%20Paradise"
-  },
-  {
-    "artist": "Jackyl",
-    "title": "Down On Me",
-    "search": "https://www.youtube.com/results?search_query=Jackyl%20Down%20On%20Me"
-  },
-  {
-    "artist": "Scorpions",
-    "title": "Arizona",
-    "search": "https://www.youtube.com/results?search_query=Scorpions%20Arizona"
-  },
-  {
-    "artist": "Warrant",
-    "title": "Blind Faith",
-    "search": "https://www.youtube.com/results?search_query=Warrant%20Blind%20Faith"
-  },
-  {
     "artist": "Ratt",
     "title": "Back For More",
     "search": "https://www.youtube.com/results?search_query=Ratt%20Back%20For%20More"
@@ -1653,5 +1238,445 @@
     "artist": "Motley Crue",
     "title": "Wild Side",
     "search": "https://www.youtube.com/results?search_query=Motley%20Crue%20Wild%20Side"
+  },
+  {
+    "artist": "Motley Crue",
+    "title": "Rattlesnake Shake",
+    "search": "https://www.youtube.com/results?search_query=Motley%20Crue%20Rattlesnake%20Shake"
+  },
+  {
+    "artist": "Firehouse",
+    "title": "Rockin Around The Christmas Tree",
+    "search": "https://www.youtube.com/results?search_query=Firehouse%20Rockin%20Around%20The%20Christmas%20Tree"
+  },
+  {
+    "artist": "Great White",
+    "title": "Gimme Some Lovin'",
+    "search": "https://www.youtube.com/results?search_query=Great%20White%20Gimme%20Some%20Lovin%27"
+  },
+  {
+    "artist": "Lita Ford",
+    "title": "Back To The Cave",
+    "search": "https://www.youtube.com/results?search_query=Lita%20Ford%20Back%20To%20The%20Cave"
+  },
+  {
+    "artist": "McAuley Schenker Group",
+    "title": "Gimme Your Love",
+    "search": "https://www.youtube.com/results?search_query=McAuley%20Schenker%20Group%20Gimme%20Your%20Love"
+  },
+  {
+    "artist": "Warrant",
+    "title": "32 Pennies",
+    "search": "https://www.youtube.com/results?search_query=Warrant%2032%20Pennies"
+  },
+  {
+    "artist": "Bang Tango",
+    "title": "Breaking Up A Heart Of Stone",
+    "search": "https://www.youtube.com/results?search_query=Bang%20Tango%20Breaking%20Up%20A%20Heart%20Of%20Stone"
+  },
+  {
+    "artist": "W.A.S.P.",
+    "title": "Hold On To My Heart",
+    "search": "https://www.youtube.com/results?search_query=W.A.S.P.%20Hold%20On%20To%20My%20Heart"
+  },
+  {
+    "artist": "Scorpions",
+    "title": "Big City Nights",
+    "search": "https://www.youtube.com/results?search_query=Scorpions%20Big%20City%20Nights"
+  },
+  {
+    "artist": "John Norum",
+    "title": "Let Me Love You",
+    "search": "https://www.youtube.com/results?search_query=John%20Norum%20Let%20Me%20Love%20You"
+  },
+  {
+    "artist": "House Of Lords",
+    "title": "I Wanna Be Loved",
+    "search": "https://www.youtube.com/results?search_query=House%20Of%20Lords%20I%20Wanna%20Be%20Loved"
+  },
+  {
+    "artist": "Y&T",
+    "title": "I'll Keep On Believin' (Do You Know)",
+    "search": "https://www.youtube.com/results?search_query=Y%26T%20I%27ll%20Keep%20On%20Believin%27%20%28Do%20You%20Know%29"
+  },
+  {
+    "artist": "Lita Ford",
+    "title": "Playin' With Fire",
+    "search": "https://www.youtube.com/results?search_query=Lita%20Ford%20Playin%27%20With%20Fire"
+  },
+  {
+    "artist": "Ratt",
+    "title": "What You Give Is What You Get",
+    "search": "https://www.youtube.com/results?search_query=Ratt%20What%20You%20Give%20Is%20What%20You%20Get"
+  },
+  {
+    "artist": "Britny Fox",
+    "title": "Louder",
+    "search": "https://www.youtube.com/results?search_query=Britny%20Fox%20Louder"
+  },
+  {
+    "artist": "Tesla",
+    "title": "Love Song",
+    "search": "https://www.youtube.com/results?search_query=Tesla%20Love%20Song"
+  },
+  {
+    "artist": "Enuff Z'Nuff",
+    "title": "New Thing",
+    "search": "https://www.youtube.com/results?search_query=Enuff%20Z%27Nuff%20New%20Thing"
+  },
+  {
+    "artist": "Def Leppard",
+    "title": "Tear It Down",
+    "search": "https://www.youtube.com/results?search_query=Def%20Leppard%20Tear%20It%20Down"
+  },
+  {
+    "artist": "Junkyard",
+    "title": "Hollywood",
+    "search": "https://www.youtube.com/results?search_query=Junkyard%20Hollywood"
+  },
+  {
+    "artist": "Stryper",
+    "title": "Ashes To Roses",
+    "search": "https://www.youtube.com/results?search_query=Stryper%20Ashes%20To%20Roses"
+  },
+  {
+    "artist": "Cinderella",
+    "title": "Shelter Me",
+    "search": "https://www.youtube.com/results?search_query=Cinderella%20Shelter%20Me"
+  },
+  {
+    "artist": "Hear 'n Aid",
+    "title": "Stars",
+    "search": "https://www.youtube.com/results?search_query=Hear%20%27n%20Aid%20Stars"
+  },
+  {
+    "artist": "Bang Tango",
+    "title": "Love Injection",
+    "search": "https://www.youtube.com/results?search_query=Bang%20Tango%20Love%20Injection"
+  },
+  {
+    "artist": "Sleeze Beez",
+    "title": "I Don't Want To Live Without You",
+    "search": "https://www.youtube.com/results?search_query=Sleeze%20Beez%20I%20Don%27t%20Want%20To%20Live%20Without%20You"
+  },
+  {
+    "artist": "Danger Danger",
+    "title": "Bang Bang",
+    "search": "https://www.youtube.com/results?search_query=Danger%20Danger%20Bang%20Bang"
+  },
+  {
+    "artist": "Trixter",
+    "title": "Rockin' Horse",
+    "search": "https://www.youtube.com/results?search_query=Trixter%20Rockin%27%20Horse"
+  },
+  {
+    "artist": "Judas Priest",
+    "title": "Livin' After Midnight",
+    "search": "https://www.youtube.com/results?search_query=Judas%20Priest%20Livin%27%20After%20Midnight"
+  },
+  {
+    "artist": "Def Leppard",
+    "title": "All I Want Is Everything",
+    "search": "https://www.youtube.com/results?search_query=Def%20Leppard%20All%20I%20Want%20Is%20Everything"
+  },
+  {
+    "artist": "Skid Row",
+    "title": "18 And Life",
+    "search": "https://www.youtube.com/results?search_query=Skid%20Row%2018%20And%20Life"
+  },
+  {
+    "artist": "Quiet Riot",
+    "title": "Party All Night",
+    "search": "https://www.youtube.com/results?search_query=Quiet%20Riot%20Party%20All%20Night"
+  },
+  {
+    "artist": "Keel",
+    "title": "Because The Night",
+    "search": "https://www.youtube.com/results?search_query=Keel%20Because%20The%20Night"
+  },
+  {
+    "artist": "Scorpions",
+    "title": "Wind Of Change",
+    "search": "https://www.youtube.com/results?search_query=Scorpions%20Wind%20Of%20Change"
+  },
+  {
+    "artist": "Cinderella",
+    "title": "Somebody Save Me",
+    "search": "https://www.youtube.com/results?search_query=Cinderella%20Somebody%20Save%20Me"
+  },
+  {
+    "artist": "L.A. Guns",
+    "title": "I Wanna Be Your Man",
+    "search": "https://www.youtube.com/results?search_query=L.A.%20Guns%20I%20Wanna%20Be%20Your%20Man"
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "Only Lonely (Live) Tokyo",
+    "search": "https://www.youtube.com/results?search_query=Bon%20Jovi%20Only%20Lonely%20%28Live%29%20Tokyo"
+  },
+  {
+    "artist": "Alias",
+    "title": "Waiting For Love",
+    "search": "https://www.youtube.com/results?search_query=Alias%20Waiting%20For%20Love"
+  },
+  {
+    "artist": "Winger",
+    "title": "Hungry",
+    "search": "https://www.youtube.com/results?search_query=Winger%20Hungry"
+  },
+  {
+    "artist": "Kix",
+    "title": "Girl Money",
+    "search": "https://www.youtube.com/results?search_query=Kix%20Girl%20Money"
+  },
+  {
+    "artist": "Tyketto",
+    "title": "Seasons",
+    "search": "https://www.youtube.com/results?search_query=Tyketto%20Seasons"
+  },
+  {
+    "artist": "Night Ranger",
+    "title": "Goodbye",
+    "search": "https://www.youtube.com/results?search_query=Night%20Ranger%20Goodbye"
+  },
+  {
+    "artist": "Nelson",
+    "title": "(Can't Live Without Your) Love And Affection",
+    "search": "https://www.youtube.com/results?search_query=Nelson%20%28Can%27t%20Live%20Without%20Your%29%20Love%20And%20Affection"
+  },
+  {
+    "artist": "Y&T",
+    "title": "All American Boy",
+    "search": "https://www.youtube.com/results?search_query=Y%26T%20All%20American%20Boy"
+  },
+  {
+    "artist": "Stryper",
+    "title": "Always There For You",
+    "search": "https://www.youtube.com/results?search_query=Stryper%20Always%20There%20For%20You"
+  },
+  {
+    "artist": "Loudness",
+    "title": "So Lonely",
+    "search": "https://www.youtube.com/results?search_query=Loudness%20So%20Lonely"
+  },
+  {
+    "artist": "Van Halen",
+    "title": "Dreams",
+    "search": "https://www.youtube.com/results?search_query=Van%20Halen%20Dreams"
+  },
+  {
+    "artist": "Black 'N Blue",
+    "title": "Hold On To 18",
+    "search": "https://www.youtube.com/results?search_query=Black%20%27N%20Blue%20Hold%20On%20To%2018"
+  },
+  {
+    "artist": "Shotgun Messiah",
+    "title": "Shout It Out",
+    "search": "https://www.youtube.com/results?search_query=Shotgun%20Messiah%20Shout%20It%20Out"
+  },
+  {
+    "artist": "KISS",
+    "title": "Forever",
+    "search": "https://www.youtube.com/results?search_query=KISS%20Forever"
+  },
+  {
+    "artist": "Quiet Riot",
+    "title": "Mama Weer All Crazee Now",
+    "search": "https://www.youtube.com/results?search_query=Quiet%20Riot%20Mama%20Weer%20All%20Crazee%20Now"
+  },
+  {
+    "artist": "Heavens Edge",
+    "title": "Find Another Way",
+    "search": "https://www.youtube.com/results?search_query=Heavens%20Edge%20Find%20Another%20Way"
+  },
+  {
+    "artist": "Easy Action",
+    "title": "We Go Rocking",
+    "search": "https://www.youtube.com/results?search_query=Easy%20Action%20We%20Go%20Rocking"
+  },
+  {
+    "artist": "Ratt",
+    "title": "City To City",
+    "search": "https://www.youtube.com/results?search_query=Ratt%20City%20To%20City"
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "In And Out Of Love",
+    "search": "https://www.youtube.com/results?search_query=Bon%20Jovi%20In%20And%20Out%20Of%20Love"
+  },
+  {
+    "artist": "Kix",
+    "title": "Midnite Dynamite",
+    "search": "https://www.youtube.com/results?search_query=Kix%20Midnite%20Dynamite"
+  },
+  {
+    "artist": "Def Leppard",
+    "title": "Work It Out",
+    "search": "https://www.youtube.com/results?search_query=Def%20Leppard%20Work%20It%20Out"
+  },
+  {
+    "artist": "Danger Danger",
+    "title": "I Still Think About You",
+    "search": "https://www.youtube.com/results?search_query=Danger%20Danger%20I%20Still%20Think%20About%20You"
+  },
+  {
+    "artist": "Scorpions",
+    "title": "Rock You Like A Hurricane",
+    "search": "https://www.youtube.com/results?search_query=Scorpions%20Rock%20You%20Like%20A%20Hurricane"
+  },
+  {
+    "artist": "Y&T",
+    "title": "Don't Be Afraid Of The Dark",
+    "search": "https://www.youtube.com/results?search_query=Y%26T%20Don%27t%20Be%20Afraid%20Of%20The%20Dark"
+  },
+  {
+    "artist": "Damn Yankees",
+    "title": "Runaway",
+    "search": "https://www.youtube.com/results?search_query=Damn%20Yankees%20Runaway"
+  },
+  {
+    "artist": "Aerosmith",
+    "title": "What It Takes",
+    "search": "https://www.youtube.com/results?search_query=Aerosmith%20What%20It%20Takes"
+  },
+  {
+    "artist": "Ratt",
+    "title": "You're In Love",
+    "search": "https://www.youtube.com/results?search_query=Ratt%20You%27re%20In%20Love"
+  },
+  {
+    "artist": "Van Halen",
+    "title": "Humans Being",
+    "search": "https://www.youtube.com/results?search_query=Van%20Halen%20Humans%20Being"
+  },
+  {
+    "artist": "Smashed Gladys",
+    "title": "Lick It Into Shape",
+    "search": "https://www.youtube.com/results?search_query=Smashed%20Gladys%20Lick%20It%20Into%20Shape"
+  },
+  {
+    "artist": "Kingdom Come",
+    "title": "What Love Can Be",
+    "search": "https://www.youtube.com/results?search_query=Kingdom%20Come%20What%20Love%20Can%20Be"
+  },
+  {
+    "artist": "Sammy Hagar",
+    "title": "I Can't Drive 55",
+    "search": "https://www.youtube.com/results?search_query=Sammy%20Hagar%20I%20Can%27t%20Drive%2055"
+  },
+  {
+    "artist": "Firehouse",
+    "title": "Shake & Tumble",
+    "search": "https://www.youtube.com/results?search_query=Firehouse%20Shake%20%26%20Tumble"
+  },
+  {
+    "artist": "Heavy Pettin'",
+    "title": "Sole Survivor",
+    "search": "https://www.youtube.com/results?search_query=Heavy%20Pettin%27%20Sole%20Survivor"
+  },
+  {
+    "artist": "L.A. Guns",
+    "title": "Never Enough",
+    "search": "https://www.youtube.com/results?search_query=L.A.%20Guns%20Never%20Enough"
+  },
+  {
+    "artist": "Honeymoon Suite",
+    "title": "New Girl Now",
+    "search": "https://www.youtube.com/results?search_query=Honeymoon%20Suite%20New%20Girl%20Now"
+  },
+  {
+    "artist": "The Darkness",
+    "title": "I Believe In A Thing Called Love",
+    "search": "https://www.youtube.com/results?search_query=The%20Darkness%20I%20Believe%20In%20A%20Thing%20Called%20Love"
+  },
+  {
+    "artist": "W.A.S.P.",
+    "title": "Forever Free",
+    "search": "https://www.youtube.com/results?search_query=W.A.S.P.%20Forever%20Free"
+  },
+  {
+    "artist": "Quiet Riot",
+    "title": "Cum On Feel The Noize",
+    "search": "https://www.youtube.com/results?search_query=Quiet%20Riot%20Cum%20On%20Feel%20The%20Noize"
+  },
+  {
+    "artist": "Kix",
+    "title": "Cool Kids",
+    "search": "https://www.youtube.com/results?search_query=Kix%20Cool%20Kids"
+  },
+  {
+    "artist": "T.N.T.",
+    "title": "Everyone's A Star",
+    "search": "https://www.youtube.com/results?search_query=T.N.T.%20Everyone%27s%20A%20Star"
+  },
+  {
+    "artist": "Helix",
+    "title": "Never Want To Lose You",
+    "search": "https://www.youtube.com/results?search_query=Helix%20Never%20Want%20To%20Lose%20You"
+  },
+  {
+    "artist": "Ratt",
+    "title": "Wanted Man",
+    "search": "https://www.youtube.com/results?search_query=Ratt%20Wanted%20Man"
+  },
+  {
+    "artist": "L.A. Guns",
+    "title": "No Mercy",
+    "search": "https://www.youtube.com/results?search_query=L.A.%20Guns%20No%20Mercy"
+  },
+  {
+    "artist": "Vinnie Vincent Invasion",
+    "title": "Back On The Streets",
+    "search": "https://www.youtube.com/results?search_query=Vinnie%20Vincent%20Invasion%20Back%20On%20The%20Streets"
+  },
+  {
+    "artist": "Dokken",
+    "title": "Alone Again",
+    "search": "https://www.youtube.com/results?search_query=Dokken%20Alone%20Again"
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "You Give Love A Bad Name",
+    "search": "https://www.youtube.com/results?search_query=Bon%20Jovi%20You%20Give%20Love%20A%20Bad%20Name"
+  },
+  {
+    "artist": "Femme Fatale",
+    "title": "Falling In And Out Of Love",
+    "search": "https://www.youtube.com/results?search_query=Femme%20Fatale%20Falling%20In%20And%20Out%20Of%20Love"
+  },
+  {
+    "artist": "Saxon",
+    "title": "I Can't Wait Anymore",
+    "search": "https://www.youtube.com/results?search_query=Saxon%20I%20Can%27t%20Wait%20Anymore"
+  },
+  {
+    "artist": "Ozzy Osbourne",
+    "title": "Shot In The Dark",
+    "search": "https://www.youtube.com/results?search_query=Ozzy%20Osbourne%20Shot%20In%20The%20Dark"
+  },
+  {
+    "artist": "Ratt",
+    "title": "Shame Shame Shame",
+    "search": "https://www.youtube.com/results?search_query=Ratt%20Shame%20Shame%20Shame"
+  },
+  {
+    "artist": "Triumph",
+    "title": "Follow Your Heart",
+    "search": "https://www.youtube.com/results?search_query=Triumph%20Follow%20Your%20Heart"
+  },
+  {
+    "artist": "Def Leppard",
+    "title": "Tonight",
+    "search": "https://www.youtube.com/results?search_query=Def%20Leppard%20Tonight"
+  },
+  {
+    "artist": "Motley Crue",
+    "title": "Same Ol' Situation",
+    "search": "https://www.youtube.com/results?search_query=Motley%20Crue%20Same%20Ol%27%20Situation"
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "Breakout",
+    "search": "https://www.youtube.com/results?search_query=Bon%20Jovi%20Breakout"
   }
 ]
