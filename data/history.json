@@ -1,653 +1,5 @@
 [
   {
-    "id": "147358",
-    "playedAt": 1797435891000,
-    "artist": "Ace Frehley",
-    "title": "It's Over Now",
-    "album": "Second Sighting",
-    "key": "ace frehley|it s over now"
-  },
-  {
-    "id": "147361",
-    "playedAt": 1797436165000,
-    "artist": "Poison",
-    "title": "Ride The Wind",
-    "album": "Flesh & Blood",
-    "key": "poison|ride the wind"
-  },
-  {
-    "id": "147364",
-    "playedAt": 1797436393000,
-    "artist": "Every Mother's Nightmare",
-    "title": "Walls Come Down",
-    "album": "Every Mother's Nightmare",
-    "key": "every mother s nightmare|walls come down"
-  },
-  {
-    "id": "147366",
-    "playedAt": 1797436702000,
-    "artist": "White Lion",
-    "title": "Love Don't Come Easy",
-    "album": "Mane Attraction",
-    "key": "white lion|love don t come easy"
-  },
-  {
-    "id": "147369",
-    "playedAt": 1797436937000,
-    "artist": "L.A. Guns",
-    "title": "The Ballad Of Jayne",
-    "album": "Cocked & Loaded",
-    "key": "l a guns|the ballad of jayne"
-  },
-  {
-    "id": "147372",
-    "playedAt": 1797437206000,
-    "artist": "Ratt",
-    "title": "Wanted Man",
-    "album": "Out of the Cellar",
-    "key": "ratt|wanted man"
-  },
-  {
-    "id": "147375",
-    "playedAt": 1797437421000,
-    "artist": "Aerosmith",
-    "title": "Rag Doll",
-    "album": "Permanent Vacation",
-    "key": "aerosmith|rag doll"
-  },
-  {
-    "id": "147378",
-    "playedAt": 1797437677000,
-    "artist": "Extreme",
-    "title": "Rise",
-    "album": "Six",
-    "key": "extreme|rise"
-  },
-  {
-    "id": "147380",
-    "playedAt": 1797437946000,
-    "artist": "Kingdom Come",
-    "title": "Who Do You Love",
-    "album": "In Your Face",
-    "key": "kingdom come|who do you love"
-  },
-  {
-    "id": "147384",
-    "playedAt": 1797438197000,
-    "artist": "Def Leppard",
-    "title": "Don't Shoot Shotgun",
-    "album": "Hysteria",
-    "key": "def leppard|don t shoot shotgun"
-  },
-  {
-    "id": "147386",
-    "playedAt": 1797438463000,
-    "artist": "Whitesnake",
-    "title": "Now You're Gone",
-    "album": "Slip of the Tongue",
-    "key": "whitesnake|now you re gone"
-  },
-  {
-    "id": "147389",
-    "playedAt": 1797438702000,
-    "artist": "Britny Fox",
-    "title": "Dream On",
-    "album": "Boys In Heat",
-    "key": "britny fox|dream on"
-  },
-  {
-    "id": "147391",
-    "playedAt": 1797438976000,
-    "artist": "Warrant",
-    "title": "Let It Rain",
-    "album": "Dog Eat Dog",
-    "key": "warrant|let it rain"
-  },
-  {
-    "id": "147394",
-    "playedAt": 1797439229000,
-    "artist": "David Lee Roth",
-    "title": "Yankee Rose",
-    "album": "Eat 'Em and Smile",
-    "key": "david lee roth|yankee rose"
-  },
-  {
-    "id": "147397",
-    "playedAt": 1797439443000,
-    "artist": "Lita Ford",
-    "title": "Fire In My Heart",
-    "album": "Dancin' on the Edge",
-    "key": "lita ford|fire in my heart"
-  },
-  {
-    "id": "147399",
-    "playedAt": 1797439668000,
-    "artist": "Ace Frehley",
-    "title": "Into The Night",
-    "album": "Frehley's Comet",
-    "key": "ace frehley|into the night"
-  },
-  {
-    "id": "147401",
-    "playedAt": 1797439902000,
-    "artist": "Quiet Riot",
-    "title": "Don't Wanna Be Your Fool",
-    "album": "QR",
-    "key": "quiet riot|don t wanna be your fool"
-  },
-  {
-    "id": "147406",
-    "playedAt": 1797440209000,
-    "artist": "Badlands",
-    "title": "Dreams In The Dark",
-    "album": "Badlands",
-    "key": "badlands|dreams in the dark"
-  },
-  {
-    "id": "147407",
-    "playedAt": 1797440411000,
-    "artist": "White Lion",
-    "title": "All You Need Is Rock 'n' Roll",
-    "album": "Pride",
-    "key": "white lion|all you need is rock n roll"
-  },
-  {
-    "id": "147409",
-    "playedAt": 1797440648000,
-    "artist": "Damn Yankees",
-    "title": "Runaway",
-    "album": "Damn Yankees",
-    "key": "damn yankees|runaway"
-  },
-  {
-    "id": "147412",
-    "playedAt": 1797440880000,
-    "artist": "Cinderella",
-    "title": "Heartbreak Station",
-    "album": "Heartbreak Station",
-    "key": "cinderella|heartbreak station"
-  },
-  {
-    "id": "147415",
-    "playedAt": 1797441149000,
-    "artist": "Alice Cooper",
-    "title": "Poison",
-    "album": "Trash",
-    "key": "alice cooper|poison"
-  },
-  {
-    "id": "147418",
-    "playedAt": 1797441404000,
-    "artist": "Poison",
-    "title": "Back To The Rocking Horse",
-    "album": "Open Up and Say...Ahh!",
-    "key": "poison|back to the rocking horse"
-  },
-  {
-    "id": "147421",
-    "playedAt": 1797441625000,
-    "artist": "Faster Pussycat",
-    "title": "You're So Vain",
-    "album": "Rubáiyát: Elektra's 40th Anniversary",
-    "key": "faster pussycat|you re so vain"
-  },
-  {
-    "id": "147423",
-    "playedAt": 1797441859000,
-    "artist": "Def Leppard",
-    "title": "Stagefright",
-    "album": "Pyromania",
-    "key": "def leppard|stagefright"
-  },
-  {
-    "id": "147426",
-    "playedAt": 1797442104000,
-    "artist": "Dokken",
-    "title": "Just Got Lucky",
-    "album": "Tooth and Nail",
-    "key": "dokken|just got lucky"
-  },
-  {
-    "id": "147429",
-    "playedAt": 1797442376000,
-    "artist": "KISS",
-    "title": "Turn On The Night",
-    "album": "Crazy Nights",
-    "key": "kiss|turn on the night"
-  },
-  {
-    "id": "147430",
-    "playedAt": 1797442568000,
-    "artist": "Hurricane",
-    "title": "Hurricane",
-    "album": "Take What You Want",
-    "key": "hurricane|hurricane"
-  },
-  {
-    "id": "147433",
-    "playedAt": 1797442783000,
-    "artist": "Winger",
-    "title": "Without The Night",
-    "album": "Winger",
-    "key": "winger|without the night"
-  },
-  {
-    "id": "147437",
-    "playedAt": 1797443076000,
-    "artist": "Quiet Riot",
-    "title": "Metal Health (Bang Your Head)",
-    "album": "Metal Health",
-    "key": "quiet riot|metal health bang your head"
-  },
-  {
-    "id": "147439",
-    "playedAt": 1797443390000,
-    "artist": "Zebra",
-    "title": "Can't Live Without",
-    "album": "3.V",
-    "key": "zebra|can t live without"
-  },
-  {
-    "id": "147441",
-    "playedAt": 1797443609000,
-    "artist": "Love/Hate",
-    "title": "Blackout In The Red Room",
-    "album": "Blackout In The Red Room",
-    "key": "love hate|blackout in the red room"
-  },
-  {
-    "id": "147444",
-    "playedAt": 1797443759000,
-    "artist": "Ozzy Osbourne",
-    "title": "So Tired",
-    "album": "Bark at the Moon",
-    "key": "ozzy osbourne|so tired"
-  },
-  {
-    "id": "147446",
-    "playedAt": 1797444006000,
-    "artist": "Ratt",
-    "title": "I Want A Woman",
-    "album": "Reach For the Sky",
-    "key": "ratt|i want a woman"
-  },
-  {
-    "id": "147448",
-    "playedAt": 1797444224000,
-    "artist": "Slaughter",
-    "title": "Eye To Eye",
-    "album": "Stick It To Ya",
-    "key": "slaughter|eye to eye"
-  },
-  {
-    "id": "147450",
-    "playedAt": 1797444443000,
-    "artist": "Shark Island",
-    "title": "Paris Calling",
-    "album": "Law of the Order",
-    "key": "shark island|paris calling"
-  },
-  {
-    "id": "147453",
-    "playedAt": 1797444729000,
-    "artist": "Scorpions",
-    "title": "Wind Of Change",
-    "album": "Crazy World",
-    "key": "scorpions|wind of change"
-  },
-  {
-    "id": "147456",
-    "playedAt": 1797444952000,
-    "artist": "Tesla",
-    "title": "Signs [Acoustic]",
-    "album": "Five Man Acoustical Jam",
-    "key": "tesla|signs"
-  },
-  {
-    "id": "147459",
-    "playedAt": 1797445131000,
-    "artist": "Poison",
-    "title": "Stand",
-    "album": "Native Tongue",
-    "key": "poison|stand"
-  },
-  {
-    "id": "147462",
-    "playedAt": 1797445456000,
-    "artist": "Babylon A.D.",
-    "title": "The Kid Goes Wild",
-    "album": "Babylon A.D.",
-    "key": "babylon a d|the kid goes wild"
-  },
-  {
-    "id": "147464",
-    "playedAt": 1797445720000,
-    "artist": "Y&T",
-    "title": "All American Boy",
-    "album": "Down For The Count",
-    "key": "y and t|all american boy"
-  },
-  {
-    "id": "147467",
-    "playedAt": 1797445870000,
-    "artist": "Warrant",
-    "title": "Uncle Toms Cabin",
-    "album": "Cherry Pie",
-    "key": "warrant|uncle toms cabin"
-  },
-  {
-    "id": "147468",
-    "playedAt": 1797446068000,
-    "artist": "Kix",
-    "title": "She Dropped Me The Bomb",
-    "album": "Blow My Fuse",
-    "key": "kix|she dropped me the bomb"
-  },
-  {
-    "id": "147470",
-    "playedAt": 1797446295000,
-    "artist": "John Norum f/Joey Tempest",
-    "title": "We Will Be Strong",
-    "album": "Face The Truth",
-    "key": "john norum f joey tempest|we will be strong"
-  },
-  {
-    "id": "147473",
-    "playedAt": 1797446529000,
-    "artist": "Firehouse",
-    "title": "Here For You",
-    "album": "Firehouse 3",
-    "key": "firehouse|here for you"
-  },
-  {
-    "id": "147476",
-    "playedAt": 1797446758000,
-    "artist": "Motley Crue",
-    "title": "Wild Side",
-    "album": "Girls, Girls, Girls",
-    "key": "motley crue|wild side"
-  },
-  {
-    "id": "147478",
-    "playedAt": 1797447030000,
-    "artist": "Helix",
-    "title": "Running Wild In The 21st Century",
-    "album": "Back for Another Taste",
-    "key": "helix|running wild in the 21st century"
-  },
-  {
-    "id": "147479",
-    "playedAt": 1797447236000,
-    "artist": "Lee Aaron",
-    "title": "Whatcha Do to My Body",
-    "album": "Bodyrock",
-    "key": "lee aaron|whatcha do to my body"
-  },
-  {
-    "id": "147482",
-    "playedAt": 1797447496000,
-    "artist": "Keel",
-    "title": "Dreams Are Not Enough",
-    "album": "Larger Than Live",
-    "key": "keel|dreams are not enough"
-  },
-  {
-    "id": "147485",
-    "playedAt": 1797447749000,
-    "artist": "Great White",
-    "title": "Call It Rock N' Roll",
-    "album": "Hooked",
-    "key": "great white|call it rock n roll"
-  },
-  {
-    "id": "147488",
-    "playedAt": 1797447983000,
-    "artist": "Poison",
-    "title": "Look But You Can't Touch",
-    "album": "Open Up and Say... Ahh!",
-    "key": "poison|look but you can t touch"
-  },
-  {
-    "id": "147491",
-    "playedAt": 1797448185000,
-    "artist": "Jack Starr's Burning Starr",
-    "title": "Send Me An Angel",
-    "album": "Jack Starr's Burning Starr",
-    "key": "jack starr s burning starr|send me an angel"
-  },
-  {
-    "id": "147493",
-    "playedAt": 1797448442000,
-    "artist": "Def Leppard",
-    "title": "Bringin' On The Heartbreak",
-    "album": "High 'N' Dry",
-    "key": "def leppard|bringin on the heartbreak"
-  },
-  {
-    "id": "147496",
-    "playedAt": 1797448707000,
-    "artist": "Lita Ford",
-    "title": "Shot Of Poison",
-    "album": "Dangerous Curves",
-    "key": "lita ford|shot of poison"
-  },
-  {
-    "id": "147499",
-    "playedAt": 1797448905000,
-    "artist": "King Kobra",
-    "title": "Hunger",
-    "album": "Ready To Strike",
-    "key": "king kobra|hunger"
-  },
-  {
-    "id": "147500",
-    "playedAt": 1797449105000,
-    "artist": "Giant",
-    "title": "I'm A Believer",
-    "album": "Last of the Runaways",
-    "key": "giant|i m a believer"
-  },
-  {
-    "id": "147503",
-    "playedAt": 1797449453000,
-    "artist": "Twisted Sister",
-    "title": "We're Not Gonna Take It",
-    "album": "Stay Hungry",
-    "key": "twisted sister|we re not gonna take it"
-  },
-  {
-    "id": "147505",
-    "playedAt": 1797449663000,
-    "artist": "Masi",
-    "title": "God Promised A Paradise",
-    "album": "Downtown Dreamers",
-    "key": "masi|god promised a paradise"
-  },
-  {
-    "id": "147506",
-    "playedAt": 1797449850000,
-    "artist": "Europe",
-    "title": "I'll Cry For You",
-    "album": "Prisoners in Paradise",
-    "key": "europe|i ll cry for you"
-  },
-  {
-    "id": "147508",
-    "playedAt": 1797450121000,
-    "artist": "Enuff Z'Nuff",
-    "title": "I Could Never Be Without You",
-    "album": "Enuff Z'nuff",
-    "key": "enuff z nuff|i could never be without you"
-  },
-  {
-    "id": "147512",
-    "playedAt": 1797450322000,
-    "artist": "Cinderella",
-    "title": "The Last Mile",
-    "album": "Long Cold Winter",
-    "key": "cinderella|the last mile"
-  },
-  {
-    "id": "147514",
-    "playedAt": 1797450531000,
-    "artist": "Killer Dwarfs",
-    "title": "Hard Luck Town",
-    "album": "Method To The Madness",
-    "key": "killer dwarfs|hard luck town"
-  },
-  {
-    "id": "147516",
-    "playedAt": 1797450785000,
-    "artist": "Poison",
-    "title": "Life Goes On",
-    "album": "Flesh & Blood",
-    "key": "poison|life goes on"
-  },
-  {
-    "id": "147519",
-    "playedAt": 1797451070000,
-    "artist": "Honeymoon Suite",
-    "title": "It's Over Now",
-    "album": "Racing After Midnight",
-    "key": "honeymoon suite|it s over now"
-  },
-  {
-    "id": "147522",
-    "playedAt": 1797451317000,
-    "artist": "Def Leppard",
-    "title": "Make Love Like A Man",
-    "album": "Adrenalize",
-    "key": "def leppard|make love like a man"
-  },
-  {
-    "id": "147524",
-    "playedAt": 1797451568000,
-    "artist": "Judas Priest",
-    "title": "Locked In",
-    "album": "Turbo",
-    "key": "judas priest|locked in"
-  },
-  {
-    "id": "147527",
-    "playedAt": 1797451813000,
-    "artist": "Bon Jovi",
-    "title": "Shot Through The Heart",
-    "album": "Bon Jovi",
-    "key": "bon jovi|shot through the heart"
-  },
-  {
-    "id": "147529",
-    "playedAt": 1797452062000,
-    "artist": "Great White",
-    "title": "House Of Broken Love",
-    "album": "…Twice Shy",
-    "key": "great white|house of broken love"
-  },
-  {
-    "id": "147533",
-    "playedAt": 1797452421000,
-    "artist": "Warrant",
-    "title": "Sometimes She Cries",
-    "album": "Dirty Rotten Filthy Stinking Rich",
-    "key": "warrant|sometimes she cries"
-  },
-  {
-    "id": "147535",
-    "playedAt": 1797452680000,
-    "artist": "Cinderella",
-    "title": "The More Things Change",
-    "album": "Heartbreak Station",
-    "key": "cinderella|the more things change"
-  },
-  {
-    "id": "147538",
-    "playedAt": 1797452926000,
-    "artist": "Scorpions",
-    "title": "Don't Believe Her",
-    "album": "Crazy World",
-    "key": "scorpions|don t believe her"
-  },
-  {
-    "id": "147542",
-    "playedAt": 1797453219000,
-    "artist": "White Lion",
-    "title": "Wait",
-    "album": "Pride",
-    "key": "white lion|wait"
-  },
-  {
-    "id": "147544",
-    "playedAt": 1797453456000,
-    "artist": "Pretty Boy Floyd",
-    "title": "Rock & Roll (Is Gonna Set The Night On Fire)",
-    "album": "Leather Boyz with Electric Toyz",
-    "key": "pretty boy floyd|rock and roll is gonna set the night on fire"
-  },
-  {
-    "id": "147545",
-    "playedAt": 1797453648000,
-    "artist": "Salty Dog",
-    "title": "Come Along",
-    "album": "Every Dog Has Its Day",
-    "key": "salty dog|come along"
-  },
-  {
-    "id": "147549",
-    "playedAt": 1797453943000,
-    "artist": "Krokus",
-    "title": "Screaming In The Night",
-    "album": "Headhunter",
-    "key": "krokus|screaming in the night"
-  },
-  {
-    "id": "147557",
-    "playedAt": 1797454334000,
-    "artist": "Def Leppard",
-    "title": "Too Late For Love",
-    "album": "Pyromania",
-    "key": "def leppard|too late for love"
-  },
-  {
-    "id": "147559",
-    "playedAt": 1797454590000,
-    "artist": "Ratt",
-    "title": "Body Talk",
-    "album": "Dancing Undercover",
-    "key": "ratt|body talk"
-  },
-  {
-    "id": "147561",
-    "playedAt": 1797454809000,
-    "artist": "Icon",
-    "title": "Danger Calling",
-    "album": "Night Of The Crime",
-    "key": "icon|danger calling"
-  },
-  {
-    "id": "147564",
-    "playedAt": 1797455020000,
-    "artist": "Kix",
-    "title": "Tear Down The Walls",
-    "album": "Hot Wire",
-    "key": "kix|tear down the walls"
-  },
-  {
-    "id": "147566",
-    "playedAt": 1797455292000,
-    "artist": "Trixter",
-    "title": "One In A Million",
-    "album": "Trixter",
-    "key": "trixter|one in a million"
-  },
-  {
-    "id": "147569",
-    "playedAt": 1797455582000,
-    "artist": "Great White",
-    "title": "Desert Moon",
-    "album": "Hooked",
-    "key": "great white|desert moon"
-  },
-  {
     "id": "147572",
     "playedAt": 1797455838000,
     "artist": "Lion",
@@ -19190,5 +18542,629 @@
     "title": "Hunger",
     "album": "Ready To Strike",
     "key": "king kobra|hunger"
+  },
+  {
+    "id": "153673",
+    "playedAt": 1798040759000,
+    "artist": "Tora Tora",
+    "title": "As Time Goes By",
+    "album": "Wild America",
+    "key": "tora tora|as time goes by"
+  },
+  {
+    "id": "153676",
+    "playedAt": 1798041020000,
+    "artist": "Whitesnake",
+    "title": "Here I Go Again",
+    "album": "Whitesnake",
+    "key": "whitesnake|here i go again"
+  },
+  {
+    "id": "153679",
+    "playedAt": 1798041287000,
+    "artist": "KISS",
+    "title": "All Hell's Breakin' Loose",
+    "album": "Lick It Up",
+    "key": "kiss|all hell s breakin loose"
+  },
+  {
+    "id": "153681",
+    "playedAt": 1798041547000,
+    "artist": "Loudness",
+    "title": "Let It Go",
+    "album": "Lightning Strikes",
+    "key": "loudness|let it go"
+  },
+  {
+    "id": "153683",
+    "playedAt": 1798041795000,
+    "artist": "Great White",
+    "title": "Save Your Love",
+    "album": "Once Bitten",
+    "key": "great white|save your love"
+  },
+  {
+    "id": "153687",
+    "playedAt": 1798042058000,
+    "artist": "Scorpions",
+    "title": "Big City Nights",
+    "album": "Love at First Sting",
+    "key": "scorpions|big city nights"
+  },
+  {
+    "id": "153689",
+    "playedAt": 1798042294000,
+    "artist": "Skid Row",
+    "title": "Youth Gone Wild",
+    "album": "Skid Row",
+    "key": "skid row|youth gone wild"
+  },
+  {
+    "id": "153692",
+    "playedAt": 1798042494000,
+    "artist": "No Shame",
+    "title": "No Shame",
+    "album": "Good Girls Don't Last",
+    "key": "no shame|no shame"
+  },
+  {
+    "id": "153695",
+    "playedAt": 1798042714000,
+    "artist": "Rage of Angels",
+    "title": "Do You Still Believe In Love",
+    "album": "Rage of Angels",
+    "key": "rage of angels|do you still believe in love"
+  },
+  {
+    "id": "153698",
+    "playedAt": 1798042973000,
+    "artist": "Bon Jovi",
+    "title": "Lay Your Hands On Me",
+    "album": "New Jersey",
+    "key": "bon jovi|lay your hands on me"
+  },
+  {
+    "id": "153700",
+    "playedAt": 1798043323000,
+    "artist": "Def Leppard",
+    "title": "Make Love Like A Man",
+    "album": "Adrenalize",
+    "key": "def leppard|make love like a man"
+  },
+  {
+    "id": "153703",
+    "playedAt": 1798043573000,
+    "artist": "Whitesnake",
+    "title": "Standing In The Shadow",
+    "album": "Slide It In",
+    "key": "whitesnake|standing in the shadow"
+  },
+  {
+    "id": "153705",
+    "playedAt": 1798043767000,
+    "artist": "Scorpions",
+    "title": "Walking On The Edge",
+    "album": "Savage Amusement",
+    "key": "scorpions|walking on the edge"
+  },
+  {
+    "id": "153709",
+    "playedAt": 1798044018000,
+    "artist": "Dangerous Toys",
+    "title": "Scared",
+    "album": "Dangerous Toys",
+    "key": "dangerous toys|scared"
+  },
+  {
+    "id": "153710",
+    "playedAt": 1798044242000,
+    "artist": "Motley Crue",
+    "title": "Keep Your Eye On The Money",
+    "album": "Theatre of Pain",
+    "key": "motley crue|keep your eye on the money"
+  },
+  {
+    "id": "153712",
+    "playedAt": 1798044495000,
+    "artist": "Poison",
+    "title": "Look But You Can't Touch",
+    "album": "Open Up and Say... Ahh!",
+    "key": "poison|look but you can t touch"
+  },
+  {
+    "id": "153714",
+    "playedAt": 1798044697000,
+    "artist": "Metallica",
+    "title": "Nothing Else Matters",
+    "album": "Black Album",
+    "key": "metallica|nothing else matters"
+  },
+  {
+    "id": "153718",
+    "playedAt": 1798045089000,
+    "artist": "Cinderella",
+    "title": "Shelter Me",
+    "album": "Heartbreak Station",
+    "key": "cinderella|shelter me"
+  },
+  {
+    "id": "153724",
+    "playedAt": 1798045359000,
+    "artist": "Def Leppard",
+    "title": "Women",
+    "album": "Hysteria",
+    "key": "def leppard|women"
+  },
+  {
+    "id": "153726",
+    "playedAt": 1798045696000,
+    "artist": "Britny Fox",
+    "title": "Standing In The Shadows",
+    "album": "Boys In Heat",
+    "key": "britny fox|standing in the shadows"
+  },
+  {
+    "id": "153729",
+    "playedAt": 1798045923000,
+    "artist": "Enuff Z'Nuff",
+    "title": "Fly High Michelle",
+    "album": "Enuff Z'Nuff",
+    "key": "enuff z nuff|fly high michelle"
+  },
+  {
+    "id": "153732",
+    "playedAt": 1798046157000,
+    "artist": "Poison",
+    "title": "Talk Dirty To Me",
+    "album": "Look What The Cat Dragged In",
+    "key": "poison|talk dirty to me"
+  },
+  {
+    "id": "153734",
+    "playedAt": 1798046380000,
+    "artist": "Whitesnake",
+    "title": "Children Of The Night",
+    "album": "Whitesnake",
+    "key": "whitesnake|children of the night"
+  },
+  {
+    "id": "153737",
+    "playedAt": 1798046638000,
+    "artist": "Y&T",
+    "title": "Eyes Of A Stranger",
+    "album": "Contagious",
+    "key": "y and t|eyes of a stranger"
+  },
+  {
+    "id": "153740",
+    "playedAt": 1798046931000,
+    "artist": "Motley Crue",
+    "title": "Girls Girls Girls",
+    "album": "Girls, Girls, Girls",
+    "key": "motley crue|girls girls girls"
+  },
+  {
+    "id": "153744",
+    "playedAt": 1798047194000,
+    "artist": "Vixen",
+    "title": "How Much Love",
+    "album": "Rev It Up",
+    "key": "vixen|how much love"
+  },
+  {
+    "id": "153746",
+    "playedAt": 1798047451000,
+    "artist": "Bonfire",
+    "title": "Sword And Stone",
+    "album": "Shocker Movie Soundtrack",
+    "key": "bonfire|sword and stone"
+  },
+  {
+    "id": "153749",
+    "playedAt": 1798047679000,
+    "artist": "Pretty Boy Floyd",
+    "title": "I Wanna Be With You",
+    "album": "Leather Boyz With Electric Toyz",
+    "key": "pretty boy floyd|i wanna be with you"
+  },
+  {
+    "id": "153752",
+    "playedAt": 1798047907000,
+    "artist": "Kix",
+    "title": "Blow My Fuse",
+    "album": "Blow My Fuse",
+    "key": "kix|blow my fuse"
+  },
+  {
+    "id": "153753",
+    "playedAt": 1798048121000,
+    "artist": "Zodiac Mindwarp",
+    "title": "Prime Mover",
+    "album": "Tattooed Beat Messiah",
+    "key": "zodiac mindwarp|prime mover"
+  },
+  {
+    "id": "153755",
+    "playedAt": 1798048287000,
+    "artist": "Killer Dwarfs",
+    "title": "Startin' To Shine",
+    "album": "Big Deal",
+    "key": "killer dwarfs|startin to shine"
+  },
+  {
+    "id": "153756",
+    "playedAt": 1798048544000,
+    "artist": "Coverdale / Page",
+    "title": "Take Me For A Little While",
+    "album": "Coverdale / Page",
+    "key": "coverdale page|take me for a little while"
+  },
+  {
+    "id": "153761",
+    "playedAt": 1798048920000,
+    "artist": "Firehouse",
+    "title": "Reach For The Sky",
+    "album": "Hold Your Fire",
+    "key": "firehouse|reach for the sky"
+  },
+  {
+    "id": "153764",
+    "playedAt": 1798049201000,
+    "artist": "Def Leppard",
+    "title": "Love And Affection",
+    "album": "Hysteria",
+    "key": "def leppard|love and affection"
+  },
+  {
+    "id": "153767",
+    "playedAt": 1798049455000,
+    "artist": "HSAS",
+    "title": "Whiter Shade Of Pale",
+    "album": "Through the Fire",
+    "key": "hsas|whiter shade of pale"
+  },
+  {
+    "id": "153769",
+    "playedAt": 1798049737000,
+    "artist": "Poison",
+    "title": "Something To Believe In",
+    "album": "Flesh & Blood",
+    "key": "poison|something to believe in"
+  },
+  {
+    "id": "153772",
+    "playedAt": 1798050065000,
+    "artist": "Sammy Hagar",
+    "title": "I Can't Drive 55",
+    "album": "VOA",
+    "key": "sammy hagar|i can t drive 55"
+  },
+  {
+    "id": "153773",
+    "playedAt": 1798050302000,
+    "artist": "Great White",
+    "title": "Desert Moon",
+    "album": "Hooked",
+    "key": "great white|desert moon"
+  },
+  {
+    "id": "153776",
+    "playedAt": 1798050558000,
+    "artist": "Mr. Big",
+    "title": "Stop Messing Around",
+    "album": "Lean Into It",
+    "key": "mr big|stop messing around"
+  },
+  {
+    "id": "153780",
+    "playedAt": 1798050800000,
+    "artist": "Def Leppard",
+    "title": "Foolin'",
+    "album": "Pyromania",
+    "key": "def leppard|foolin"
+  },
+  {
+    "id": "153781",
+    "playedAt": 1798051065000,
+    "artist": "White Lion",
+    "title": "Broken Heart",
+    "album": "Fight to Survive",
+    "key": "white lion|broken heart"
+  },
+  {
+    "id": "153784",
+    "playedAt": 1798051273000,
+    "artist": "Danger Danger",
+    "title": "Comin' Home",
+    "album": "Screw It!",
+    "key": "danger danger|comin home"
+  },
+  {
+    "id": "153786",
+    "playedAt": 1798051528000,
+    "artist": "Guns N' Roses",
+    "title": "Don't Cry",
+    "album": "Use Your Illusion I",
+    "key": "guns n roses|don t cry"
+  },
+  {
+    "id": "153790",
+    "playedAt": 1798051810000,
+    "artist": "Cinderella",
+    "title": "Shake Me",
+    "album": "Night Songs",
+    "key": "cinderella|shake me"
+  },
+  {
+    "id": "153792",
+    "playedAt": 1798052024000,
+    "artist": "Only Child",
+    "title": "Save A Place In Your Heart",
+    "album": "Only Child (Deluxe Version)",
+    "key": "only child|save a place in your heart"
+  },
+  {
+    "id": "153795",
+    "playedAt": 1798052269000,
+    "artist": "Pretty Boy Floyd",
+    "title": "Rock & Roll (Is Gonna Set The Night On Fire)",
+    "album": "Leather Boyz with Electric Toyz",
+    "key": "pretty boy floyd|rock and roll is gonna set the night on fire"
+  },
+  {
+    "id": "153797",
+    "playedAt": 1798052461000,
+    "artist": "Winger",
+    "title": "Who's the One",
+    "album": "Pull",
+    "key": "winger|who s the one"
+  },
+  {
+    "id": "153801",
+    "playedAt": 1798052789000,
+    "artist": "Slaughter",
+    "title": "Burnin' Bridges",
+    "album": "Stick It To Ya",
+    "key": "slaughter|burnin bridges"
+  },
+  {
+    "id": "153803",
+    "playedAt": 1798053031000,
+    "artist": "Lita Ford",
+    "title": "Gotta Let Go",
+    "album": "Dancin' On The Edge",
+    "key": "lita ford|gotta let go"
+  },
+  {
+    "id": "153805",
+    "playedAt": 1798053306000,
+    "artist": "Black 'N Blue",
+    "title": "Nature Of The Beach",
+    "album": "Without Love",
+    "key": "black n blue|nature of the beach"
+  },
+  {
+    "id": "153808",
+    "playedAt": 1798053521000,
+    "artist": "Kix",
+    "title": "Don't Close Your Eyes",
+    "album": "Blow My Fuse",
+    "key": "kix|don t close your eyes"
+  },
+  {
+    "id": "153811",
+    "playedAt": 1798053764000,
+    "artist": "Bon Jovi",
+    "title": "You Give Love A Bad Name",
+    "album": "Slippery When Wet",
+    "key": "bon jovi|you give love a bad name"
+  },
+  {
+    "id": "153813",
+    "playedAt": 1798053979000,
+    "artist": "Contraband",
+    "title": "All The Way From Memphis",
+    "album": "Contraband",
+    "key": "contraband|all the way from memphis"
+  },
+  {
+    "id": "153816",
+    "playedAt": 1798054260000,
+    "artist": "Motley Crue",
+    "title": "On With The Show",
+    "album": "Too Fast For Love",
+    "key": "motley crue|on with the show"
+  },
+  {
+    "id": "153819",
+    "playedAt": 1798054507000,
+    "artist": "Tyketto",
+    "title": "Higher Than High",
+    "album": "Closer To The Sun",
+    "key": "tyketto|higher than high"
+  },
+  {
+    "id": "153822",
+    "playedAt": 1798054772000,
+    "artist": "Dokken",
+    "title": "Dream Warriors",
+    "album": "Back for the Attack",
+    "key": "dokken|dream warriors"
+  },
+  {
+    "id": "153825",
+    "playedAt": 1798055051000,
+    "artist": "Tesla",
+    "title": "Little Suzi",
+    "album": "Mechanical Resonance",
+    "key": "tesla|little suzi"
+  },
+  {
+    "id": "153827",
+    "playedAt": 1798055288000,
+    "artist": "Eyes",
+    "title": "Callin' All Girls",
+    "album": "Eyes",
+    "key": "eyes|callin all girls"
+  },
+  {
+    "id": "153830",
+    "playedAt": 1798055539000,
+    "artist": "Warrant",
+    "title": "Let It Rain",
+    "album": "Dog Eat Dog",
+    "key": "warrant|let it rain"
+  },
+  {
+    "id": "153833",
+    "playedAt": 1798055792000,
+    "artist": "Lita Ford",
+    "title": "Playin' With Fire",
+    "album": "Dangerous Curves",
+    "key": "lita ford|playin with fire"
+  },
+  {
+    "id": "153836",
+    "playedAt": 1798056022000,
+    "artist": "Enuff Z'Nuff",
+    "title": "Happy Holiday",
+    "album": "Monster Ballads Xmas",
+    "key": "enuff z nuff|happy holiday"
+  },
+  {
+    "id": "153839",
+    "playedAt": 1798056279000,
+    "artist": "Impellitteri",
+    "title": "Stand In Line",
+    "album": "Stand In Line",
+    "key": "impellitteri|stand in line"
+  },
+  {
+    "id": "153841",
+    "playedAt": 1798056543000,
+    "artist": "Def Leppard",
+    "title": "Rock Brigade",
+    "album": "On Through The Night",
+    "key": "def leppard|rock brigade"
+  },
+  {
+    "id": "153843",
+    "playedAt": 1798056721000,
+    "artist": "Cheap Trick",
+    "title": "The Flame",
+    "album": "Lap of Luxury",
+    "key": "cheap trick|the flame"
+  },
+  {
+    "id": "153847",
+    "playedAt": 1798057011000,
+    "artist": "Europe",
+    "title": "Superstitious",
+    "album": "Out Of This World",
+    "key": "europe|superstitious"
+  },
+  {
+    "id": "153849",
+    "playedAt": 1798057282000,
+    "artist": "Van Halen",
+    "title": "Don't Tell Me (What Love Can Do)",
+    "album": "Balance",
+    "key": "van halen|don t tell me what love can do"
+  },
+  {
+    "id": "153853",
+    "playedAt": 1798057623000,
+    "artist": "EZO",
+    "title": "Flashback Heart Attack",
+    "album": "EZO",
+    "key": "ezo|flashback heart attack"
+  },
+  {
+    "id": "153855",
+    "playedAt": 1798057862000,
+    "artist": "White Lion",
+    "title": "When The Children Cry",
+    "album": "Pride",
+    "key": "white lion|when the children cry"
+  },
+  {
+    "id": "153859",
+    "playedAt": 1798058104000,
+    "artist": "Vixen",
+    "title": "Edge Of A Broken Heart",
+    "album": "Vixen",
+    "key": "vixen|edge of a broken heart"
+  },
+  {
+    "id": "153861",
+    "playedAt": 1798058354000,
+    "artist": "Dangerous Toys",
+    "title": "Sport'n A Woody",
+    "album": "Dangerous Toys",
+    "key": "dangerous toys|sport n a woody"
+  },
+  {
+    "id": "153864",
+    "playedAt": 1798058556000,
+    "artist": "Y&T",
+    "title": "L.A. Rocks",
+    "album": "Contagious",
+    "key": "y and t|l a rocks"
+  },
+  {
+    "id": "153866",
+    "playedAt": 1798058842000,
+    "artist": "Cinderella",
+    "title": "Coming Home",
+    "album": "Long Cold Winter",
+    "key": "cinderella|coming home"
+  },
+  {
+    "id": "153868",
+    "playedAt": 1798059123000,
+    "artist": "Whitesnake",
+    "title": "Straight For The Heart",
+    "album": "Whitesnake (30th Anniversary Super Deluxe Edition)",
+    "key": "whitesnake|straight for the heart"
+  },
+  {
+    "id": "153870",
+    "playedAt": 1798059337000,
+    "artist": "Van Halen",
+    "title": "Cabo Wabo",
+    "album": "OU812",
+    "key": "van halen|cabo wabo"
+  },
+  {
+    "id": "153873",
+    "playedAt": 1798059740000,
+    "artist": "Bad English",
+    "title": "Price Of Love",
+    "album": "Bad English",
+    "key": "bad english|price of love"
+  },
+  {
+    "id": "153876",
+    "playedAt": 1798059999000,
+    "artist": "Quiet Riot",
+    "title": "Cum On Feel The Noize",
+    "album": "Metal Health",
+    "key": "quiet riot|cum on feel the noize"
+  },
+  {
+    "id": "153880",
+    "playedAt": 1798060277000,
+    "artist": "Bon Jovi",
+    "title": "Love Is War",
+    "album": "New Jersey (Deluxe Edition)",
+    "key": "bon jovi|love is war"
+  },
+  {
+    "id": "153881",
+    "playedAt": 1798060523000,
+    "artist": "KISS",
+    "title": "Let's Put The X In Sex",
+    "album": "Smashes, Thrashes & Hits",
+    "key": "kiss|let s put the x in sex"
   }
 ]
